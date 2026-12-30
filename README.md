@@ -44,6 +44,11 @@ A role-based Django web application connecting users with psychologists and yoga
 
 [**Explore Mindfy →**](https://github.com/chinmaiunni/Mindfy)
 
+### Other projects
+
+- [**Careconnect**](https://github.com/chinmaiunni/Careconnect) — PHP and MySQL healthcare application for home nursing bookings and pharmacy prescription workflows.
+- [**Vaccine On Time**](https://github.com/chinmaiunni/Vaccine-On-Time) — Web-based vaccination booking platform.
+
 ## Tech stack
 
 **Languages**
@@ -76,7 +81,6 @@ A role-based Django web application connecting users with psychologists and yoga
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chinmaiunni&theme=tokyonight" alt="GitHub statistics" width="48%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chinmaiunni&theme=tokyonight" alt="Repositories by language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chinmaiunni&theme=tokyonight" alt="GitHub contribution activity" width="98%" />
 </div>
 
 ---
